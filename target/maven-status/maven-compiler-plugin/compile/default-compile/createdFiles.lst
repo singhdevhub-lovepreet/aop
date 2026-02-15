@@ -1,0 +1,6 @@
+springaop/App.class
+service/CustomerService.class
+service/OrderService.class
+dao/CustomerDao.class
+aspect/LoggingAspect.class
+config/AppConfig.class
