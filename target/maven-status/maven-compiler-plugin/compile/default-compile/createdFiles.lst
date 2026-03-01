@@ -1,6 +1,5 @@
 springaop/App.class
-service/CustomerService.class
-service/OrderService.class
-dao/CustomerDao.class
-aspect/LoggingAspect.class
-config/AppConfig.class
+springaop/entity/Item.class
+springaop/controller/ItemController.class
+springaop/service/ItemService.class
+springaop/repository/ItemRepository.class
