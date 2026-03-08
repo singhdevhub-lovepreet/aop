@@ -1,5 +1,12 @@
 springaop/App.class
-springaop/entity/Item.class
+springaop/repository/ItemRepository.class
+springaop/dao/ItemDaoInterface.class
+springaop/dao/ItemDaoImpl.class
+springaop/dto/ItemResponseDto$ItemResponseDtoBuilder.class
+springaop/dto/ItemRequestDto.class
+springaop/dto/ItemResponseDto.class
 springaop/controller/ItemController.class
 springaop/service/ItemService.class
-springaop/repository/ItemRepository.class
+springaop/entity/Item.class
+springaop/utils/ItemConverter.class
+springaop/dto/ItemRequestDto$ItemRequestDtoBuilder.class
