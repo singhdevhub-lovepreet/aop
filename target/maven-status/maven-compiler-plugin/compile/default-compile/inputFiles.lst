@@ -1,10 +1,15 @@
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/App.java
+/Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/config/SecurityConfig.java
+/Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/controller/GreetingController.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/controller/ItemController.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/dao/ItemDaoImpl.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/dao/ItemDaoInterface.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/dto/ItemRequestDto.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/dto/ItemResponseDto.java
+/Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/entity/CustomUser.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/entity/Item.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/repository/ItemRepository.java
+/Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/repository/UserRepository.java
+/Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/service/CustomUserDetailsService.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/service/ItemService.java
 /Users/lovepreetsingh/Desktop/aop/src/main/java/springaop/utils/ItemConverter.java

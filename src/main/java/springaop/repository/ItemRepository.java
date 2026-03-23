@@ -13,4 +13,6 @@ public interface ItemRepository extends JpaRepository<Item, Long> {
 
     Item findByNameContainingIgnoreCase(String name); // SELECT * from item where name = "apple" LIMIT 1;
 
+    // ORMs
+
 }
